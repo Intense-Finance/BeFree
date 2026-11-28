@@ -4,14 +4,15 @@ BeFree is a dark industrial storefront theme for OpenCart 4. Your real categorie
 
 The extension **code** OpenCart uses is `befree`. The name people see in Extensions and in System → Settings is **BeFree OpenCart Theme**. Both have to match the files in this package. Renaming only the zip is not enough.
 
-Version 1.2.7.
-![image description](/BeFree1.png)
-![image description](/BeFree2.png)
+Version 1.2.7. See [CHANGELOG.md](CHANGELOG.md) for every release, and the [releases page](https://github.com/Intense-Finance/BeFree/releases) for downloads and checksums.
+
+![BeFree screenshot](BeFree1.png)
+![BeFree screenshot](BeFree2.png)
 ## License
 
 GNU General Public License version 3. The full text is in [LICENSE](LICENSE).
 
-GPLv3 is the right license for this theme. OpenCart itself is GPLv3. A theme that runs inside OpenCart and replaces its templates should use a GPL-compatible license, and GPLv3 is the one that matches the core with no extra doubt. It is also what you asked for.
+GPLv3 is the right license for this theme. OpenCart itself is GPLv3. A theme that runs inside OpenCart and replaces its templates should use a GPL-compatible license, and GPLv3 is the one that matches the core with no extra doubt. It also matches the license of the OpenCart core.
 
 GPLv3 lets anyone, anywhere, use, copy, modify, and redistribute this theme, including commercially, if they:
 
@@ -26,7 +27,7 @@ Copyright (C) 2026 BeFree OpenCart Theme contributors.
 
 Generated with Grok (xAI). That credit is requested. It is not an extra restriction on the GPL.
 
-![image description](/BeFree3.png)
+![BeFree screenshot](BeFree3.png)
 
 ## What you may not assume
 
@@ -44,7 +45,7 @@ To redistribute this theme worldwide under GPLv3:
 8. Export and sanctions rules still apply to you as the distributor. A GPL theme does not exempt anyone from those laws.
 
 You do not need a separate paid license from the author to sell stores that use BeFree, or to put BeFree on a download site, as long as the GPL conditions above stay intact.
-![image description](/BeFree4.png)
+![BeFree screenshot](BeFree4.png)
 
 ## Credit
 
@@ -56,7 +57,7 @@ Please keep the credit. It is already in these places:
 
 It is not printed on the public storefront. Stores you build should not have to show a Grok badge to their customers.
 
-![image description](/BeFree5.png)
+![BeFree screenshot](BeFree5.png)
 
 ## Requirements
 
@@ -77,7 +78,7 @@ That behavior follows the OpenCart source for those releases. It has not been cl
 
 ## Install
 
-![image description](/BeFree6.png)
+![BeFree screenshot](BeFree6.png)
 
 
 The uploaded file name **must** be `befree.ocmod.zip`. OpenCart names the folder from that filename: `extension/befree/`. If you upload `my-theme.ocmod.zip`, the code becomes `my-theme` and the theme will not load.
